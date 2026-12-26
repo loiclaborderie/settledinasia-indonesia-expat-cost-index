@@ -1,0 +1,9 @@
+age_bracket,genki_traveler_eur_mo,genki_native_basic_eur_mo,safetywing_complete_usd_mo,allianz_care_core_usd_yr,pacific_cross_usd_yr,cigna_global_gold_usd_yr,notes
+25-34,52-62,165,177.50,1600-2300,1400-2200,3200-5300,Excl. USA; Genki Native Basic uses EUR 1k deductible
+35-39,62,210,177.50,2000-2900,1800-2800,4000-6400,Excl. USA; SafetyWing Complete flat 18-39 band
+40-44,88,260,253.50,2200-3200,2200-3400,4500-7200,Excl. USA; SafetyWing 40-49 band
+50-55,135,324-414,380.50,3000-4500,3200-5000,6800-10500,Genki Native Basic EUR 324 (50-54) / EUR 414 (age 55 max join)
+56-59,135,CLOSED,380.50,3400-5400,3800-6000,8500-13000,Genki Native closes to new applicants at 55 (existing members keep lifetime renewal)
+60-64,215,CLOSED,681.50,3800-6000+,4500-7200,10000-16000,SafetyWing Complete 3.84x jump vs 18-39; closes at 64
+65-70,215 (to 69),CLOSED,CLOSED,4500-7500,5500-9000,15000-25000,SafetyWing Complete closed; inpatient-only IPMI saves 40-55%
+71-75,CLOSED,CLOSED,CLOSED,5500-9500,Case-by-case (max 75),18000-30000,Traditional IPMI only; medical underwriting required
